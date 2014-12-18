@@ -40,7 +40,7 @@ The `NULL` macro expands to a null pointer constant. An integer constant express
 
 The macro names defined by the C99 specification but not currently supported by OpenCL are reserved for future use.
 
-The predefined identifier __func__ is available.
+The predefined identifier `__func__` is available.
 
 ##AMD
 ###GPU devices:
