@@ -1,4 +1,17 @@
 #OpenCL 1.0
+The following predefined macro names are available.
+
+`__FILE__` The presumed name of the current source file (a character string literal).
+`__LINE__` The presumed line number (within the current source file) of the current source line (an integer constant).
+`__OPENCL_VERSION__` substitutes an integer reflecting the version number of the OpenCL supported by the OpenCL device. The version of OpenCL described in this document will have __OPENCL_VERSION__ substitute the integer 100.
+`__ENDIAN_LITTLE__` is used to determine if the OpenCL device is a little endian architecture or a big endian architecture (an integer constant of 1 if device is little endian and is undefined otherwise). Also refer to CL_DEVICE_ENDIAN_LITTLE specified in the table of OpenCL Device Queries for clGetDeviceInfo.
+`__ROUNDING_MODE__` is used to determine the current rounding mode and is set to rte. The `__ROUNDING_MODE__` only affects the rounding mode of conversions to a float type. `__kernel_exec(X, typen)` (and `kernel_exec(X, typen)`) is defined as follows:
+```C
+     __kernel __attribute__((work_group_size_hint(X, 1, 1))) \
+              __attribute__((vec_type_hint(typen)))
+```
+`__IMAGE_SUPPORT__` is used to determine if the OpenCL device supports images. This is an integer constant of 1 if images are supported and is undefined otherwise. Also refer to CL_DEVICE_IMAGE_SUPPORT specified in the table of OpenCL Device Queries for clGetDeviceInfo.
+`__FAST_RELAXED_MATH__` is used to determine if the cl-fast-relaxed-math optimization option is specified in build options given to clBuildProgram. This is an integer constant of 1 if the cl-fast-relaxed-math build option is specified and is undefined otherwise. The macro names defined by the C99 specification but not currently supported by OpenCL are reserved for future use.
 
 #OpenCL 1.1
 
