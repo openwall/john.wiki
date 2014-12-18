@@ -19,6 +19,8 @@ The following predefined macro names are available.
 
 `__FAST_RELAXED_MATH__` is used to determine if the cl-fast-relaxed-math optimization option is specified in build options given to clBuildProgram. This is an integer constant of 1 if the cl-fast-relaxed-math build option is specified and is undefined otherwise. The macro names defined by the C99 specification but not currently supported by OpenCL are reserved for future use.
 
+The macro names defined by the C99 specification but not currently supported by OpenCL are reserved for future use.
+
 ##OpenCL 1.1
 `CL_VERSION_1_0` substitutes the integer 100 reflecting the OpenCL 1.0 version.
 
@@ -37,8 +39,6 @@ The following predefined macro names are available.
 `CL_DEVICE_MAX_GLOBAL_VARIABLE_SIZE` expands to a positive integer specifying the maximum size in bytes for a program scope variable or static function variable. This is the same value as CL_DEVICE_MAX_GLOBAL_VARIABLE_SIZE returned by clGetDeviceInfo in table 4.3.
 
 The `NULL` macro expands to a null pointer constant. An integer constant expression with the value 0, or such an expression cast to type void * is called a null pointer constant.
-
-The macro names defined by the C99 specification but not currently supported by OpenCL are reserved for future use.
 
 The predefined identifier `__func__` is available.
 
