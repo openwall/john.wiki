@@ -8,7 +8,7 @@ $ gccmacros -m32 | grep -E "(MMX|SSE|AVX|XOP)"
 #define __SSE__ 1
 #define __SSE3__ 1
 
-$ gccmacros -mavx | grep -E "(MMX|SSE|AVX|XOP)"
+$ gccmacros -march=native | grep -E "(MMX|SSE|AVX|XOP)"
 #define __SSE4_1__ 1
 #define __MMX__ 1
 #define __SSE4_2__ 1
