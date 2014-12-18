@@ -1,5 +1,5 @@
 Welcome to the JohnTheRipper wiki!
 
-[[Assorted tips and tricks (short notes)]]
+[[Show all predefined macros for your compiler]]
 
 [[Predefined macros in OpenCL (standard and proprietary)]]
