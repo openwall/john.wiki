@@ -20,6 +20,9 @@ The following predefined macro names are available.
 `__FAST_RELAXED_MATH__` is used to determine if the cl-fast-relaxed-math optimization option is specified in build options given to clBuildProgram. This is an integer constant of 1 if the cl-fast-relaxed-math build option is specified and is undefined otherwise. The macro names defined by the C99 specification but not currently supported by OpenCL are reserved for future use.
 
 ##OpenCL 1.1
+`CL_VERSION_1_0` substitutes the integer 100 reflecting the OpenCL 1.0 version.
+
+`CL_VERSION_1_1` substitutes the integer 110 reflecting the OpenCL 1.1 version.
 
 ##OpenCL 1.2
 
