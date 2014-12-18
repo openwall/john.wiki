@@ -1,4 +1,4 @@
-#OpenCL 1.0
+##OpenCL 1.0
 The following predefined macro names are available.
 
 `__FILE__` The presumed name of the current source file (a character string literal).
@@ -19,14 +19,14 @@ The following predefined macro names are available.
 
 `__FAST_RELAXED_MATH__` is used to determine if the cl-fast-relaxed-math optimization option is specified in build options given to clBuildProgram. This is an integer constant of 1 if the cl-fast-relaxed-math build option is specified and is undefined otherwise. The macro names defined by the C99 specification but not currently supported by OpenCL are reserved for future use.
 
-#OpenCL 1.1
+##OpenCL 1.1
 
-#OpenCL 1.2
+##OpenCL 1.2
 
-#OpenCL 2.0
+##OpenCL 2.0
 
-#AMD
-##GPU devices:
+##AMD
+###GPU devices:
 ```
 __WinterPark__
 __BeaverCreek__
@@ -47,11 +47,11 @@ __ATI_RV710__
 __Loveland__
 __GPU__
 ```
-##CPU devices:
+###CPU devices:
 ```
 __CPU__
 __X86__
 __X86_64__
 ```
 
-#nvidia
+##nvidia
