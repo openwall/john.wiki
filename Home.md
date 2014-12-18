@@ -1,3 +1,3 @@
 Welcome to the JohnTheRipper wiki!
 
-<test>
+[test]
