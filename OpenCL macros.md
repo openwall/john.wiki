@@ -9,7 +9,9 @@ The following predefined macro names are available.
 
 `__ENDIAN_LITTLE__` is used to determine if the OpenCL device is a little endian architecture or a big endian architecture (an integer constant of 1 if device is little endian and is undefined otherwise). Also refer to CL_DEVICE_ENDIAN_LITTLE specified in the table of OpenCL Device Queries for clGetDeviceInfo.
 
-`__ROUNDING_MODE__` is used to determine the current rounding mode and is set to rte. The `__ROUNDING_MODE__` only affects the rounding mode of conversions to a float type. `__kernel_exec(X, typen)` (and `kernel_exec(X, typen)`) is defined as follows:
+`__ROUNDING_MODE__` is used to determine the current rounding mode and is set to rte. The `__ROUNDING_MODE__` only affects the rounding mode of conversions to a float type.
+
+`__kernel_exec(X, typen)` (and `kernel_exec(X, typen)`) is defined as follows:
 ```C
      __kernel __attribute__((work_group_size_hint(X, 1, 1))) \
               __attribute__((vec_type_hint(typen)))
