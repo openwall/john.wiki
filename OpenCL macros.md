@@ -23,6 +23,19 @@ The following predefined macro names are available.
 
 The macro names defined by the C99 specification but not currently supported by OpenCL are reserved for future use.
 
+You can test if a pragma is supported by checking whether its name is defined:
+```
+#ifdef cl_nv_pragma_unroll
+#define NVIDIA
+#endif
+```
+or
+```
+#ifdef cl_khr_byte_addressable_store
+#pragma OPENCL EXTENSION cl_khr_byte_addressable_store : disable
+#endif
+```
+
 ##OpenCL 1.1
 `CL_VERSION_1_0` substitutes the integer 100 reflecting the OpenCL 1.0 version.
 
