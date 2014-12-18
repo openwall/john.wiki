@@ -25,6 +25,9 @@ The following predefined macro names are available.
 `CL_VERSION_1_1` substitutes the integer 110 reflecting the OpenCL 1.1 version.
 
 ##OpenCL 1.2
+`CL_VERSION_1_2` substitutes the integer 120 reflecting the OpenCL 1.2 version.
+
+`__OPENCL_C_VERSION__` substitutes an integer reflecting the OpenCL C version specified by the -cl-std build option to clBuildProgram or clCompileProgram. If the -cl-std build option is not specified, the OpenCL C version supported by the compiler for this OpenCL device will be used. For version 1.20 `__OPENCL_C_VERSION__` will substitute the integer 120.
 
 ##OpenCL 2.0
 
