@@ -1,4 +1,5 @@
-This works for many other than gcc too, eg. clang and icc: `gcc -dM -E -x c /dev/null`. You can add switches and see how output differs:
+This works for many other than gcc too, eg. clang and icc: 
+`gcc -dM -E -x c /dev/null`. You can add switches and see how output differs:
 ```
 $ alias gccmacros='gcc -dM -E -x c /dev/null'
 
