@@ -4,6 +4,7 @@ Welcome to the JohnTheRipper wiki!
 
 [[Predefined macros in OpenCL (standard and proprietary)]]
 
+[[AMD GPU driver version mess]]
 
 ***
 See also Openwall's wiki at <http://openwall.info/wiki/john>
