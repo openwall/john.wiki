@@ -79,7 +79,7 @@ __ATI_RV710__
 __Loveland__
 __GPU__
 ```
-Note! There is no `__HAWAII__` macro when running a R9 290X with Catalyst 14.9 so we can't trust that one to ever exist.
+Note! There is no `__HAWAII__` macro when running a R9 290X with Catalyst 14.9 so we can't trust that one to ever exist. Hmm wait a minute maybe I never tried `__Hawaii__`... will re-check that later.
 
 ###CPU devices:
 ```
