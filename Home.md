@@ -6,5 +6,7 @@ Welcome to the JohnTheRipper wiki!
 
 [[AMD GPU driver version mess]]
 
+[[VLIW5 speedup from vectorizing]]
+
 ***
 See also Openwall's wiki at <http://openwall.info/wiki/john>
