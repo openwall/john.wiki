@@ -31,4 +31,4 @@ Ratio:	1.00000 real, 0.97561 virtual	office2013-opencl, MS Office 2013 (100,000 
 Ratio:	1.33333 real, 1.34906 virtual	sha1crypt-opencl, (NetBSD):Raw
 Ratio:	1.42564 real, 1.41961 virtual	wpapsk-opencl, WPA/WPA2 PSK:Raw
 ```
-So even a register starved device can get over 2x speed from vectorizing. Only a single format needed to run scalar for best performance.
+So even a register starved device can get over 2x speed from vectorizing. Only Office2013 (64-bit) needed to run scalar for best performance. Actually it too can get 21% faster than scalar running 2x, but the kernel duration got too long in wall clock time.
