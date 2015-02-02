@@ -1,5 +1,5 @@
-Version | fglrx | OpenCL | Name | Now on
-------- | ----- | ------ | ---- | ------
+Version | fglrx | OpenCL | Name | Now on | Notes
+------- | ----- | ------ | ---- | ------ | -----
 12.3 | 8.951 |
 12.4 | 8.961 |
 12.6 | 8.98 |
@@ -12,4 +12,4 @@ Version | fglrx | OpenCL | Name | Now on
 14.4 | 14.100 | 1445.5 | mantle
 14.6beta | 14.20.7 | 1526.3
 14.9 | 14.301 | 1573.4
-14.12 | 14.501 | 1642.5 | omega
+14.12 | 14.501 | 1642.5 | omega | | *Blacklisted by Atom for being too buggy*
