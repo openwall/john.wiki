@@ -35,11 +35,27 @@ or
 #pragma OPENCL EXTENSION cl_khr_byte_addressable_store : disable
 #endif
 ```
-
-##OpenCL 1.1
-`CL_VERSION_1_0` substitutes the integer 100 reflecting the OpenCL 1.0 version. *These macros are visible on host side, but note that the device may have a lower level than the driver.*
+----
+*The `CL_VERSION_x_y` macros listed below are visible on host side, but note that they only tell the state of your headers (and probably your libs/drivers). The device may have a lower level than the driver.*
 
 **Note that even if we see eg. 1.2 support when building, the binary may be run on a system with 1.1 drivers and/or a device that only supports 1.0! Only device-side macros (or using functions instead of macros) can tell the real situation.**
+
+The device code can simply use the macros since the kernels are built at run-time, but the host code need to adopt. Here's how to deal with it: First, test at run-time for device support. Second, wrap THAT in macros in order to be able to build at all on legacy systems with lower OpenCL version.
+```C
+#if CL_VERSION_1_2
+        /* get_device_version() is our helper function in common-opencl.c */
+        if (get_device_version(gpu_id) >= 120) {
+                // 1.2 specific code
+        } else
+#else
+        {
+                // fallback code for < 1.2
+        }
+#endif
+```
+
+##OpenCL 1.1
+`CL_VERSION_1_0` substitutes the integer 100 reflecting the OpenCL 1.0 version.
 
 `CL_VERSION_1_1` substitutes the integer 110 reflecting the OpenCL 1.1 version.
 
