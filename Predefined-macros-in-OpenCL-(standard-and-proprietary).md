@@ -39,7 +39,7 @@ or
 ##OpenCL 1.1
 `CL_VERSION_1_0` substitutes the integer 100 reflecting the OpenCL 1.0 version. *These macros are visible on host side, but note that the device may have a lower level than the driver.*
 
-**Note that even if we see eg. 1.2 support when building, the binary may be run on a system with 1.1 drivers and/or a device that only supports 1.0! Only device-side macros (or using functions instead of macros) can tell the real situation**
+**Note that even if we see eg. 1.2 support when building, the binary may be run on a system with 1.1 drivers and/or a device that only supports 1.0! Only device-side macros (or using functions instead of macros) can tell the real situation.**
 
 `CL_VERSION_1_1` substitutes the integer 110 reflecting the OpenCL 1.1 version.
 
