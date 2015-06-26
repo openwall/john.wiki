@@ -5,7 +5,7 @@ The following predefined macro names are available.
 
 `__LINE__` The presumed line number (within the current source file) of the current source line (an integer constant).
 
-`__OPENCL_VERSION__` substitutes an integer reflecting the version number of the OpenCL supported by the OpenCL device. OpenCL 1.0 will have __OPENCL_VERSION__ substitute the integer 100.
+`__OPENCL_VERSION__` substitutes an integer reflecting the version number of the OpenCL supported by the OpenCL device. OpenCL 1.0 will have `__OPENCL_VERSION__` substitute the integer 100.
 
 `__ENDIAN_LITTLE__` is used to determine if the OpenCL device is a little endian architecture or a big endian architecture (an integer constant of 1 if device is little endian and is undefined otherwise). Also refer to CL_DEVICE_ENDIAN_LITTLE specified in the table of OpenCL Device Queries for clGetDeviceInfo.
 
