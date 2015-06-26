@@ -100,6 +100,7 @@ __GPU__
 `__Hawaii__` is confirmed too. Note to self: `__HAWAII__` is not it. They are Capitalized lower case.
 
 ###CPU devices:
+**Note: Do not use these. They are AMD-specific.**
 ```
 __CPU__
 __X86__
