@@ -55,7 +55,7 @@ The device code can simply use the macros since the kernels are built at run-tim
 ```
 
 ##OpenCL 1.1
-`CL_VERSION_1_0` substitutes the integer 100 reflecting the OpenCL 1.0 version.
+`CL_VERSION_1_0` substitutes the integer 100 reflecting the OpenCL 1.0 version. *Please note that this macro is probably useless since it wasn't defined in the 1.0 standard...*
 
 `CL_VERSION_1_1` substitutes the integer 110 reflecting the OpenCL 1.1 version.
 
