@@ -4,8 +4,6 @@
 
 [How to add SIMD support](https://github.com/magnumripper/JohnTheRipper/wiki/How-To-Add-SIMD-Support)
 
-[How to add SIMD support](https://github.com/magnumripper/JohnTheRipper/wiki/How-To-Add-SIMD-Support)
-
 [When and how to implement a thin format](https://github.com/magnumripper/JohnTheRipper/wiki/When-And-How-To-Implement-A-Thin-Format)
 
 [How plugin systems works](https://github.com/magnumripper/JohnTheRipper/wiki/How-Plugin-Systems-Works)
