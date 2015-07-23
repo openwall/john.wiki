@@ -10,4 +10,4 @@
 
 [How to update the autoconf stuff](https://github.com/magnumripper/JohnTheRipper/wiki/How-To-Update-The-Autoconf-Stuff)
 
-[split()-vs.-prepare()](https://github.com/magnumripper/JohnTheRipper/wiki/split()-vs.-prepare())
+[split() vs. prepare()](https://github.com/magnumripper/JohnTheRipper/wiki/split()-vs.-prepare())
