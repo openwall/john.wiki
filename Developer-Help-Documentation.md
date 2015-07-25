@@ -11,3 +11,5 @@
 [How to update the autoconf stuff](https://github.com/magnumripper/JohnTheRipper/wiki/How-To-Update-The-Autoconf-Stuff)
 
 [split() vs. prepare()](https://github.com/magnumripper/JohnTheRipper/wiki/split()-vs.-prepare())
+
+[How to support memdbg](https://github.com/magnumripper/JohnTheRipper/wiki/How-to-support-memdbg)
