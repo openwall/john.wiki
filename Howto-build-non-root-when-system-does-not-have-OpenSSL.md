@@ -1,7 +1,7 @@
 If a system you are using does not have OpenSSL (or the install of OpenSSL is very old), you are not root, and can not get the system admins to install OpenSSL, here is how to proceed, by installing openssl into your local directory structure.
 
 Assumptions:  This is a unix-like system.
-Lines with a \# are 'comment' lines.  Lines starting with a \$ are actual commands you would enter.
+Lines with a \# are 'comment' lines.  Lines starting with a $ are actual commands you would enter.
 
 ```sh
 # first go into your home dir
