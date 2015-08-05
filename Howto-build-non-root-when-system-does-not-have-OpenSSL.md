@@ -2,7 +2,7 @@ If a system you are using does not have OpenSSL (or the install of OpenSSL is ve
 
 Assumptions:  Your home dir is   /home/myuser    Change this to the proper location when using these instructions.
 
-# first go into your home dir
+\# first go into your home dir
 $ cd
 
 # now make a couple of working dirs
