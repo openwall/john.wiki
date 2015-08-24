@@ -14,5 +14,6 @@ Version | fglrx | OpenCL | Name | Now on | Notes
 14.6beta | 14.20.7 | 1526.3 | mantle
 14.9 | 14.301 | 1573.4 | mantle | | *required by current oclHashcat*
 14.12 | 14.501 | 1642.5 | omega | | *Blacklisted by Atom for being too buggy*
-15.5 | 15.101 | 1702.3 | omega
-15.7 | 15.200? | 1800.5 | omega | Super
+15.5beta | 15.101 | 1702.3 | omega
+15.5 | | 1729.3 | omega
+15.7 | | 1800.5 | omega | Super
