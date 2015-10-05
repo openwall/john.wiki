@@ -7,3 +7,8 @@ To avoid local merges (see http://aaronbonner.io/post/78444674979/only-allow-git
 ```
 $ git config --global merge.ff only
 ```
+
+BTW you can show any commit with (most) WS changes muted, using eg. 
+```
+git show -w e137572
+```
