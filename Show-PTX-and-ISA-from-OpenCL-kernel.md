@@ -3,3 +3,5 @@
 3. `nvdisasm foo.o > foo.isa`
 
 Note: CUDA 7.0 ptxas complained about a 352.21 PTX file having *"Unsupported .version 4.3; current version is '4.2'"* but that can sometimes be worked around simply by editing it :sunglasses: 
+
+For AMD, use `AMD_OCL_BUILD_OPTIONS_APPEND=-save-temps`.
