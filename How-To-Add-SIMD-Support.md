@@ -1,1 +1,0 @@
-How To Add SIMD Support (Place holder)
