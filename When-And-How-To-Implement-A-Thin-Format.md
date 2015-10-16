@@ -1,1 +1,0 @@
-When And How To Implement A Thin Format (Place holder)
