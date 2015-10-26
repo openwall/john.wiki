@@ -21,6 +21,6 @@ mv ../run/john ../run/john-xop &&
 ./configure --disable-native-tests CPPFLAGS=-mavx2 --disable-openmp --enable-mpi &&
 make -s clean && make -sj12 &&
 mv ../run/john ../run/john-non-omp &&
-./configure --disable-native-tests CPPFLAGS='-mavx2 -DJOHN_SYSTEMWIDE_EXEC="\".\"" -DOMP_FALLBACK -DOMP_FALLBACK_BINARY="\"john-non-omp\"" -DCPU_FALLBACK -DCPU_FALLBACK_BINARY="\"john-avx\""' --enable-mpi &&
+./configure --disable-native-tests CPPFLAGS='-mavx2 -DJOHN_SYSTEMWIDE_EXEC="\".\"" -DOMP_FALLBACK -DOMP_FALLBACK_BINARY="\"john-non-omp\"" -DCPU_FALLBACK -DCPU_FALLBACK_BINARY="\"john-xop\""' --enable-mpi &&
 make -s clean && make -sj12 && echo All Done
 ```
