@@ -28,4 +28,10 @@ openwall         (?)
 Session completed
 ```
 
+```
+$ ../run/john -form=dynamic='sha1($s.sha1($s.sha1($p)))' --test  # Intel N2840 CPU
+Benchmarking: dynamic=sha1($s.sha1($s.sha1($p))) [128/128 SSE4.1 4x1]... DONE
+Many salts:	903840 c/s real, 922285 c/s virtual
+Only one salt:	823200 c/s real, 857500 c/s virtual
+```
 Jim's dynamic compiler is awesome! :+1: 
