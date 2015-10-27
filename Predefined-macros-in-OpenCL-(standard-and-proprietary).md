@@ -97,12 +97,12 @@ __ATI_RV710__
 __Loveland__
 __GPU__
 ```
-**Note: Do not use `__GPU__`. It's AMD-specific.**
+**Note: Do not use `__GPU__`. It's AMD-specific.** Although nowadays we define it ourselves for non-AMD.
 
 `__Hawaii__` is confirmed too. Note to self: `__HAWAII__` is not it. They are Capitalized lower case.
 
 ###CPU devices:
-**Note: Do not use these. They are AMD-specific.**
+**Note: Do not use these. They are AMD-specific.** Although nowadays we define `__CPU__` ourselves for non-AMD.
 ```
 __CPU__
 __X86__
