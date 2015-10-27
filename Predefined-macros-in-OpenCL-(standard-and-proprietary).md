@@ -119,12 +119,12 @@ Here's some things our shared code always define:
 
 `SM_MAJOR=x, SM_MINOR=y` are defined for nvidia only. For eg. Compute Capability 5.2 (sm_52) they will be 5 and 2 respectively.
 
-`OPENCL_COMPILER` is always defined for run-time OpenCL compilation. It can be used in header files that are also sourced from host side (this will be undefined then).
+`OPENCL_COMPILER` is always defined to 1 for run-time OpenCL compilation. It can be used in header files that are also sourced from host side (this will be undefined then).
 
-`__OS_X__` is defined on OS X.
+`__OS_X__` is defined to 1 on OS X.
 
-`__CPU__` is defined for CPU devices.
+`__CPU__` is defined to 1 for CPU devices.
 
-`__GPU__` is defined for GPU devices.
+`__GPU__` is defined to 1 for GPU devices.
 
 We also define `DEVICE_INFO` which is a bit field, see opencl_device_info.h for definitions and helper macros. For example, we can do things like `#if amd_vliw5(DEVICE_INFO)` after sourcing that header.
