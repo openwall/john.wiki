@@ -110,4 +110,19 @@ __X86_64__
 ```
 
 ##nvidia
-None known
+None known unfortunately
+
+##JtR Jumbo
+Here's some things our shared code always define:
+
+`DEV_VER_MAJOR=xx, DEV_VER_MINOR=yy` are the first and second groups of digits from CL_DRIVER_VERSION. For AMD, it will be eg. 1729 and 3, for Catalyst 15.5 (see [this table](https://github.com/magnumripper/JohnTheRipper/wiki/AMD-GPU-driver-version-mess)). For nvidia, it will be eg. 352 and 21 for version 352.21.
+
+`OPENCL_COMPILER` is always defined for run-time OpenCL compilation. It can be used in header files that are also source from host side (this will be undefined then).
+
+`__OS_X__` is defined on OS X.
+
+`__CPU__` is defined for CPU devices.
+
+`__GPU__` is defined for GPU devices.
+
+`SM_MAJOR=x, SM_MINOR=y` are defined for nvidia only. For eg. Compute Capability 5.2 (sm_52) they will be 5 and 2 respectively.
