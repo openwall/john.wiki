@@ -117,6 +117,8 @@ Here's some things our shared code always define:
 
 `DEV_VER_MAJOR=xx, DEV_VER_MINOR=yy` are the first and second groups of digits from CL_DRIVER_VERSION. For AMD, it will be eg. 1729 and 3, for Catalyst 15.5 (see [this table](https://github.com/magnumripper/JohnTheRipper/wiki/AMD-GPU-driver-version-mess)). For nvidia, it will be eg. 352 and 21 for version 352.21. OSX can have version strings like "10.6.42 310.42.05f01" which will just give DEV_VER_MAJOR=10 and DEV_VER_MINOR=6 and the rest is lost.
 
+`SM_MAJOR=x, SM_MINOR=y` are defined for nvidia only. For eg. Compute Capability 5.2 (sm_52) they will be 5 and 2 respectively.
+
 `OPENCL_COMPILER` is always defined for run-time OpenCL compilation. It can be used in header files that are also sourced from host side (this will be undefined then).
 
 `__OS_X__` is defined on OS X.
@@ -125,4 +127,4 @@ Here's some things our shared code always define:
 
 `__GPU__` is defined for GPU devices.
 
-`SM_MAJOR=x, SM_MINOR=y` are defined for nvidia only. For eg. Compute Capability 5.2 (sm_52) they will be 5 and 2 respectively.
+We also define `DEVICE_INFO` which is a bit field, see opencl_device_info.h for definitions and helper macros. For example, we can do things like `#if amd_vliw5(DEVICE_INFO)` after sourcing that header.
