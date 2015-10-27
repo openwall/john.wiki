@@ -117,7 +117,7 @@ Here's some things our shared code always define:
 
 `DEV_VER_MAJOR=xx, DEV_VER_MINOR=yy` are the first and second groups of digits from CL_DRIVER_VERSION. For AMD, it will be eg. 1729 and 3, for Catalyst 15.5 (see [this table](https://github.com/magnumripper/JohnTheRipper/wiki/AMD-GPU-driver-version-mess)). For nvidia, it will be eg. 352 and 21 for version 352.21.
 
-`OPENCL_COMPILER` is always defined for run-time OpenCL compilation. It can be used in header files that are also source from host side (this will be undefined then).
+`OPENCL_COMPILER` is always defined for run-time OpenCL compilation. It can be used in header files that are also sourced from host side (this will be undefined then).
 
 `__OS_X__` is defined on OS X.
 
