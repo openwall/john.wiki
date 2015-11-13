@@ -4,7 +4,7 @@ Here's how to do OpenMP or CPU fallback, with Jumbo & autoconf.
 Here's how to do just OpenMP fallback (native)
 ```
 ./configure --disable-openmp && make -s clean && make -sj12 && mv ../run/john ../run/john-non-omp &&
-./configure CPPFLAGS='-DJOHN_SYSTEMWIDE_EXEC="\".\"" -DOMP_FALLBACK -DOMP_FALLBACK_BINARY="\"john-non-omp\""' &&
+./configure CPPFLAGS='-DOMP_FALLBACK -DOMP_FALLBACK_BINARY="\"john-non-omp\""' &&
 make -s clean && make -sj12 && echo All Done
 ```
 Then, you always run "john" but it will silently switch to "john-non-omp" when applicable, for better performance.
