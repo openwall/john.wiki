@@ -36,4 +36,4 @@ mv ../run/john ../run/john-non-omp &&
 ./configure --disable-native-tests CPPFLAGS='-mavx2 -DOMP_FALLBACK -DOMP_FALLBACK_BINARY="\"john-non-omp\"" -DCPU_FALLBACK -DCPU_FALLBACK_BINARY="\"john-xop\""' &&
 make -s clean && make -sj8 && echo All Done
 ```
-The last line builds john for AVX2 and it can fallback to john-xop -> john-avx -> john-sse2 or to any of them with -non-omp. Works like a champ.
+Then, you always run "john" but it will fallback to john-xop -> john-avx -> john-sse2 or to any of them with -non-omp, as appropriate.
