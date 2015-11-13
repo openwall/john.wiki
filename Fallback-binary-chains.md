@@ -37,3 +37,25 @@ mv ../run/john ../run/john-non-omp &&
 make -s clean && make -sj8 && echo All Done
 ```
 Then, you always run "john" but it will fallback to john-xop -> john-avx -> john-sse2 or to any of them with -non-omp, as appropriate.
+
+##CPU fallback, without XOP
+Here's the same as above but without XOP, because OSX can't build XOP (native 'as' doesn't support it).
+```sh
+./configure --disable-native-tests --disable-openmp &&
+make -s clean && make -sj8 &&
+mv ../run/john ../run/john-sse2-non-omp &&
+./configure --disable-native-tests CPPFLAGS='-DOMP_FALLBACK -DOMP_FALLBACK_BINARY="\"john-sse2-non-omp\""' &&
+make -s clean && make -sj8 &&
+mv ../run/john ../run/john-sse2 &&
+./configure --disable-native-tests CPPFLAGS=-mavx --disable-openmp &&
+make -s clean && make -sj8 &&
+mv ../run/john ../run/john-avx-non-omp &&
+./configure --disable-native-tests CPPFLAGS='-mavx -DOMP_FALLBACK -DOMP_FALLBACK_BINARY="\"john-avx-non-omp\"" -DCPU_FALLBACK -DCPU_FALLBACK_BINARY="\"john-sse2\""' &&
+make -s clean && make -sj8 &&
+mv ../run/john ../run/john-avx &&
+./configure --disable-native-tests CPPFLAGS=-mavx2 --disable-openmp &&
+make -s clean && make -sj8 &&
+mv ../run/john ../run/john-non-omp &&
+./configure --disable-native-tests CPPFLAGS='-mavx2 -DOMP_FALLBACK -DOMP_FALLBACK_BINARY="\"john-non-omp\"" -DCPU_FALLBACK -DCPU_FALLBACK_BINARY="\"john-avx\""' &&
+make -s clean && make -sj8 && echo All Done
+```
