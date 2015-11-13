@@ -1,4 +1,13 @@
-Here's how to build a fallback-chain without JOHN_SYSTEMWIDE. For eg. heterogenous MPI clusters, this is required so you can just run "john" on all nodes regardless of what SIMD feature set it's got.
+##Non-OpenMP fallback
+Here's how to do just OpenMP fallback (native)
+```
+./configure --disable-openmp && make -s clean && make -sj12 && mv ../run/john ../run/john-non-omp &&
+./configure CPPFLAGS='-DJOHN_SYSTEMWIDE_EXEC="\".\"" -DOMP_FALLBACK -DOMP_FALLBACK_BINARY="\"john-non-omp\""' &&
+make -s clean && make -sj12 && echo All Done
+```
+
+##CPU fallback
+Here's how to build a CPU-fallback chain (with OpenMP fallback too) without JOHN_SYSTEMWIDE. For eg. heterogenous MPI clusters, this is required so you can just run "john" on all nodes regardless of what SIMD feature set it's got.
 ```sh
 ./configure --disable-native-tests --disable-openmp &&
 make -s clean && make -sj12 &&
@@ -25,12 +34,3 @@ mv ../run/john ../run/john-non-omp &&
 make -s clean && make -sj12 && echo All Done
 ```
 The last line builds ../run/john for AVX2 and it can fallback to john-xop -> john-avx -> john-sse2 or to any of them with -non-omp. Works like a champ.
-
-****
-
-Here's how to do just non-omp fallback (native)
-```
-./configure --disable-openmp && make -s clean && make -sj12 && mv ../run/john ../run/john-non-omp &&
-./configure CPPFLAGS='-DJOHN_SYSTEMWIDE_EXEC="\".\"" -DOMP_FALLBACK -DOMP_FALLBACK_BINARY="\"john-non-omp\"" -DCPU_FALLBACK' &&
-make -s clean && make -sj12 && echo All Done
-```
