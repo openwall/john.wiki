@@ -39,7 +39,7 @@ make -s clean && make -sj8 && echo All Done
 Then, you always run "john" but it will fallback to john-xop -> john-avx -> john-sse2 or to any of them with -non-omp, as appropriate.
 
 ##CPU fallback, without XOP
-Here's the same as above but without XOP, because OSX can't build XOP (native 'as' doesn't support it).
+Here's the same as above but without XOP, because eg. Homebrew's gcc can't build XOP.
 ```sh
 ./configure --disable-native-tests --disable-openmp &&
 make -s clean && make -sj8 &&
