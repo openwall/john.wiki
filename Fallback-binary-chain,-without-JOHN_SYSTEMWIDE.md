@@ -1,10 +1,13 @@
-##Non-OpenMP fallback
+Here's how to do OpenMP or CPU fallback, with Jumbo & autoconf.
+
+##OpenMP fallback
 Here's how to do just OpenMP fallback (native)
 ```
 ./configure --disable-openmp && make -s clean && make -sj12 && mv ../run/john ../run/john-non-omp &&
 ./configure CPPFLAGS='-DJOHN_SYSTEMWIDE_EXEC="\".\"" -DOMP_FALLBACK -DOMP_FALLBACK_BINARY="\"john-non-omp\""' &&
 make -s clean && make -sj12 && echo All Done
 ```
+Then, you always run ../run/john but it will silently switch to john-non-omp when applicable, for better performance.
 
 ##CPU fallback
 Here's how to build a CPU-fallback chain (with OpenMP fallback too) without JOHN_SYSTEMWIDE. For eg. heterogenous MPI clusters, this is required so you can just run "john" on all nodes regardless of what SIMD feature set it's got.
