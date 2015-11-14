@@ -7,3 +7,7 @@ Some key differences (apart from the crucial fact prepare() is the only one func
 - pot file lines doesn't go through prepare(). However, they DO go through split() even though it might seem unnecessary. Among other things, this means if you add a tag to bare hashes in prepare(), untagged hashes from a pot file will not be recognized. If you do it in split(), they will.
 - if things are converted in prepare(), valid() only needs to accept the canonical format.
 - If things are converted in split(), valid() needs to accept both/all formats
+
+Basically, prepare() should be used for fetching stuff from remote fields (like the conversion of pwdump format in NT) or conversion to canonical format (like raw-sha1 accepting both {SHA}Base64 and hex, but always storing them as Base64 to pot file) and split() should be used for most everything else.
+
+Another notable difference is that prepare() is **very performance critical** while split() is not. That's because prepare() will not only *always* be called while split() is only called if valid() accepted it (of course, valid() too is performance critical). It gets worse: If you didn't specify a format, *every format's prepare() will be called for every single line in your input file*. Imagine that when loading 100 million hashes.
