@@ -10,7 +10,7 @@ make -s clean && make -sj8 && echo All Done
 Then, you always run "john" but it will silently switch to "john-non-omp" when applicable, for better performance.
 
 ##CPU fallback
-Here's how to build a CPU-fallback chain (with OpenMP fallback too) without JOHN_SYSTEMWIDE. For eg. heterogenous MPI clusters, this is required so you can just run "john" on all nodes regardless of what SIMD feature set it's got.
+Here's how to build a CPU-fallback chain (with OpenMP fallback too) without JOHN_SYSTEMWIDE. For eg. heterogenous MPI clusters, fallback is required so you can just run "john" on all nodes regardless of what SIMD feature set it's got.
 ```sh
 ./configure --disable-native-tests --disable-openmp &&
 make -s clean && make -sj8 &&
