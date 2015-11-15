@@ -1,4 +1,4 @@
-Here's how to do OpenMP or CPU fallback, with Jumbo & autoconf. This works also without JOHN_SYSTEMWIDE since [9e5f65a](https://github.com/magnumripper/JohnTheRipper/commit/9e5f65a).
+Here's how to build OpenMP and/or CPU fallback, with Jumbo & autoconf. This works also without JOHN_SYSTEMWIDE since [9e5f65a](https://github.com/magnumripper/JohnTheRipper/commit/9e5f65a).
 
 ##OpenMP fallback
 Here's how to do just OpenMP fallback (native)
