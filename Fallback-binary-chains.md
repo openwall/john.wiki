@@ -63,7 +63,7 @@ make -s clean && make -sj8 && echo All Done
 ```
 
 ##"Systemwide" builds
-Just add `-DJOHN_SYSTEMWIDE`. The binary directory defaults to "/usr/share/john" and the private one to "~/.john". They can be changed by defining JOHN_SYSTEMWIDE_EXEC and/or JOHN_SYSTEMWIDE_HOME but take care to enclose them in quotes - and escape the quotes as needed - eg.
+Just add `-DJOHN_SYSTEMWIDE` to all CPPFLAGS above. The binary directory defaults to "/usr/share/john" and the private one to "~/.john". They can be changed by defining JOHN_SYSTEMWIDE_EXEC and/or JOHN_SYSTEMWIDE_HOME but take care to enclose them in quotes - and escape the quotes as needed - eg.
 ```
 ./configure --disable-native-tests CPPFLAGS='-mavx2 -DOMP_FALLBACK -DOMP_FALLBACK_BINARY="\"john-non-omp\"" -DCPU_FALLBACK -DCPU_FALLBACK_BINARY="\"john-avx\"" -DJOHN_SYSTEMWIDE -DJOHN_SYSTEMWIDE_EXEC="\"/usr/local/bin\""'
 ```
