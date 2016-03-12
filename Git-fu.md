@@ -17,3 +17,9 @@ You can show any commit with (most) WS changes muted, using eg.
 ```
 git show -w e137572
 ```
+
+----
+compare a file (for any branch) against core JtR (master branch) 
+```
+git diff origin/master origin/multisalt-resume src/recovery.c
+```
