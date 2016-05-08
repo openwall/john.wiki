@@ -1,6 +1,7 @@
 > Should they be in prepare, or in split? What are the nuances and differences?
 
 http://www.openwall.com/lists/john-dev/2014/06/24/1
+
 http://www.openwall.com/lists/john-dev/2011/07/06/8
 
 Some key differences (apart from the crucial fact prepare() is the only one function that can see other input file fields than "ciphertext"):
