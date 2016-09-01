@@ -12,8 +12,11 @@ Version | fglrx | OpenCL | Name | Now on | Notes
 14.1-betav1.3 | 13.350 | | | Travis
 14.4 | 14.100 | 1445.5 | mantle
 14.6beta | 14.20.7 | 1526.3 | mantle
-14.9 | 14.301 | 1573.4 | mantle | | *Minimum version required by current oclHashcat*
+14.9 | 14.301 | 1573.4 | mantle | | *Minimum version required by current Hashcat*
 14.12 | 14.501 | 1642.5 | omega | | *Blacklisted by Atom for being too buggy*
 15.5beta | 15.101 | 1702.3 | omega
 15.5 | | 1729.3 | omega
 15.7 | | 1800.5 | omega | Super
+15.9 | 15.201 | 1800.11
+15.11 | | 1912.5 | Crimson
+15.12 | 15.302 | 1912.5 | Crimson | | *This exact version recommended by current Hashcat*
