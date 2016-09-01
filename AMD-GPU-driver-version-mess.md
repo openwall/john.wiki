@@ -18,5 +18,5 @@ Version | fglrx | OpenCL | Name | Now on | Notes
 15.5 | | 1729.3 | omega
 15.7 | | 1800.5 | omega | Super
 15.9 | 15.201 | 1800.11
-15.11 | | 1912.5 | Crimson
+15.11 | | 1912.5 | Crimson | | Beta?
 15.12 | 15.302 | 1912.5 | Crimson | | *This exact version recommended by current Hashcat*
