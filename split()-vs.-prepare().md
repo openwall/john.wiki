@@ -6,6 +6,7 @@ http://www.openwall.com/lists/john-dev/2011/07/06/8
 
 Some key differences (apart from the crucial fact prepare() is the only one function that can see other input file fields than "ciphertext"):
 - pot file lines doesn't go through prepare(). However, they DO go through split() in order to allow case-correction for legacy pot file entries and things like that **but only with index 0** (actually they will even be rejected before calling split() if valid() returns >1) . Among other things, this means if you add a tag to bare hashes in prepare(), untagged hashes from a pot file will not be recognized. If you do it in split(), they will.
+- John "proper" does not call split for pot entries when doing --show. Jumbo does.
 - if things are converted in prepare(), valid() only needs to accept the canonical format.
 - If things are converted in split(), valid() needs to accept both/all formats
 - prepare() and valid() may be called before setting a proper input encoding, while split() shouldn't have this problem. See [#2252](https://github.com/magnumripper/JohnTheRipper/issues/2252).
