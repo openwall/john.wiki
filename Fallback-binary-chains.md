@@ -1,5 +1,7 @@
 Here's how to build OpenMP and/or CPU fallback, with Jumbo & autoconf. This works also without JOHN_SYSTEMWIDE since [9e5f65a](https://github.com/magnumripper/JohnTheRipper/commit/9e5f65a).
 
+Note that as soon as we define `CFLAGS`, we need to populate it with `-g -O2` because that's the default for it.
+
 ## OpenMP fallback
 Here's how to do just OpenMP fallback (native)
 ```
@@ -38,7 +40,7 @@ make -s clean && make -sj8 && echo All Done
 ```
 Then, you always run "john" but it will fallback to john-xop -> john-avx -> john-sse2 or to any of them with -non-omp, as appropriate.
 
-Actually, john-ssse3 and john-sse4.1 could be added to the above too.
+To be 100% optimized, john-ssse3 and john-sse4.1 could be added to the above too.
 
 ## CPU fallback, without XOP
 Here's the same as above but without XOP, because eg. Homebrew's gcc can't build XOP.
