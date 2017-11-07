@@ -15,7 +15,7 @@ We assume you are genuinely thinking you are reporting a real bug to help the pr
 - try to make your point clearer;
 - if you need support as an end-user, ask for help on the mailing list john-users at lists.openwall.com (but first see the archives at http://www.openwall.com/lists/john-users/ and make sure you set a descriptive message Subject when you post).
 ```
-####  Support on GitHub
+####  Needs Info
 ```
 Thanks for taking the time to report this.
 Without a stack trace from the crash it's very hard to determine what caused it.
