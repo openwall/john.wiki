@@ -1,4 +1,4 @@
-##OpenCL 1.0
+## OpenCL 1.0
 The following predefined macro names are available.
 
 `__FILE__` The presumed name of the current source file (a character string literal).
@@ -54,19 +54,19 @@ The device code can simply use the macros since the kernels are built at run-tim
 #endif
 ```
 
-##OpenCL 1.1
+## OpenCL 1.1
 `CL_VERSION_1_0` substitutes the integer 100 reflecting the OpenCL 1.0 version. *Please note that this macro is probably useless since it wasn't defined in the 1.0 standard...*
 
 `CL_VERSION_1_1` substitutes the integer 110 reflecting the OpenCL 1.1 version.
 
-##OpenCL 1.2
+## OpenCL 1.2
 `CL_VERSION_1_2` substitutes the integer 120 reflecting the OpenCL 1.2 version.
 
 `__OPENCL_C_VERSION__` substitutes an integer reflecting the OpenCL C version specified by the -cl-std build option to clBuildProgram or clCompileProgram. If the -cl-std build option is not specified, the OpenCL C version supported by the compiler for this OpenCL device will be used. For version 1.20 `__OPENCL_C_VERSION__` will substitute the integer 120.
 
 `__EMBEDDED_PROFILE__` will be the integer constant 1 for OpenCL devices that implement the embedded profile and is undefined otherwise. CL_PLATFORM_PROFILE defined in table 4.1 (see clGetPlatformInfo) will return the string EMBEDDED_PROFILE if the OpenCL implementation supports the embedded profile only.
 
-##OpenCL 2.0
+## OpenCL 2.0
 `CL_VERSION_2_0` substitutes the integer 200 reflecting the OpenCL 2.0 version.
 
 `CL_DEVICE_MAX_GLOBAL_VARIABLE_SIZE` expands to a positive integer specifying the maximum size in bytes for a program scope variable or static function variable. This is the same value as CL_DEVICE_MAX_GLOBAL_VARIABLE_SIZE returned by clGetDeviceInfo in table 4.3.
@@ -75,8 +75,8 @@ The `NULL` macro expands to a null pointer constant. An integer constant express
 
 The predefined identifier `__func__` is available.
 
-##AMD
-###GPU devices:
+## AMD
+### GPU devices:
 ```
 __WinterPark__
 __BeaverCreek__
@@ -101,7 +101,7 @@ __GPU__
 
 `__Hawaii__` is confirmed too. Note to self: `__HAWAII__` is not it. They are Capitalized lower case.
 
-###CPU devices:
+### CPU devices:
 **Note: Do not use these. They are AMD-specific.** Although nowadays we define `__CPU__` ourselves for non-AMD.
 ```
 __CPU__
@@ -109,10 +109,10 @@ __X86__
 __X86_64__
 ```
 
-##nvidia
+## nvidia
 None known unfortunately
 
-##JtR Jumbo
+## JtR Jumbo
 Here's some things our shared code always define:
 
 `DEV_VER_MAJOR=xx, DEV_VER_MINOR=yy` are the first and second groups of digits from CL_DRIVER_VERSION. For AMD, it will be eg. 1729 and 3, for Catalyst 15.5 (see [this table](https://github.com/magnumripper/JohnTheRipper/wiki/AMD-GPU-driver-version-mess)). For nvidia, it will be eg. 352 and 21 for version 352.21. OSX can have version strings like "10.6.42 310.42.05f01" which will just give DEV_VER_MAJOR=10 and DEV_VER_MINOR=6 and the rest is lost.
