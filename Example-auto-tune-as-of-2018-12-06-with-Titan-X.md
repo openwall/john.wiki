@@ -1,3 +1,26 @@
+Example auto-tune:
+```
+Calculating best GWS for LWS=512; max. 200ms single kernel invocation.
+Raw speed figures including buffer transfers:
+gws:      3072    70471c/s  1154455922 rounds/s  43.591ms per crypt_all()!  <--- ~45 ms
+gws:      6144   141378c/s  2316054396 rounds/s  43.457ms per crypt_all()!  <--- ~45 ms
+gws:     12288   271768c/s  4452103376 rounds/s  45.215ms per crypt_all()+  <--- ~45 ms
+gws:     24576   286046c/s  4686005572 rounds/s  85.916ms per crypt_all()+
+gws:     49152   287033c/s  4702174606 rounds/s 171.241ms per crypt_all()
+gws:     98304   288612c/s  4728041784 rounds/s 340.609ms per crypt_all()
+gws:    196608   289690c/s  4745701580 rounds/s 678.682ms per crypt_all()+
+gws:    393216   290196c/s  4753990872 rounds/s    1.354s per crypt_all()
+gws:    786432   290719c/s  4762558658 rounds/s    2.705s per crypt_all()
+gws:   1572864   290919c/s  4765835058 rounds/s    5.406s per crypt_all()
+gws:   3145728   291966c/s  4782987012 rounds/s   10.774s per crypt_all()
+
+Local worksize (LWS) 512, global worksize (GWS) 196608
+DONE
+Speed for cost 1 (key version [0:PMKID 1:WPA 2:WPA2 3:802.11w]) of 2
+Raw:    289129 c/s real, 289129 c/s virtual, GPU util: 99%
+```
+
+Same with more details:
 ```
 Calculating best GWS for LWS=512; max. 200ms single kernel invocation.
 Raw speed figures including buffer transfers:
