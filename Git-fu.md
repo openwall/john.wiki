@@ -30,3 +30,22 @@ Show any file from any branch without moving away from your current tree or touc
 git show master:src/john.c
 ```
 Note that the `src/` is needed even if your CWD is just that.
+
+----
+Check out the tree from a specific date:
+
+This syntax can't be used for anything older than 90 days.
+```
+git checkout bleeding-jumbo@{2017-11-08}
+```
+
+This works for any date:
+```
+git checkout $(git rev-list -1 --before="2017-11-08 23:59" bleeding-jumbo)
+```
+
+This variant use *author-date* instead of *commit-date*:
+```
+git checkout $(git log --reverse --author-date-order --pretty=format:'%ai %H' bleeding-jumbo | awk '{hash = $4} $1 >= "2017-11-08" {print hash; exit 0}')
+``` 
+
