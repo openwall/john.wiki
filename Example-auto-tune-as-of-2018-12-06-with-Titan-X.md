@@ -19,6 +19,7 @@ DONE
 Speed for cost 1 (key version [0:PMKID 1:WPA 2:WPA2 3:802.11w]) of 2
 Raw:    289129 c/s real, 289129 c/s virtual, GPU util: 99%
 ```
+For the above example, we probably want to set min_keys_per_crypt to 12288 since that's the point where it lifts off.
 
 Same with more details:
 ```
