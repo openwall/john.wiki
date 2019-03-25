@@ -1,5 +1,5 @@
 ### First import
-- install cvsps **version 2** as v3 breaks cvsimport
+- install cvsps **version 2** as v3 breaks cvsimport (for OSX `brew tap Frizlab/Perso && brew install cvsps@2`
 
 ```
 $ cat authors.txt 
