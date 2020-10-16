@@ -19,15 +19,15 @@ git show -w e137572
 ```
 
 ----
-Compare a file (for any branch) against core JtR (master branch) 
+Compare a file (in any branch) against "John Proper" (core branch) 
 ```
-git diff origin/master origin/multisalt-resume src/recovery.c
+git diff origin/core origin/bleeding-jumbo src/recovery.c
 ```
 
 ----
 Show any file from any branch without moving away from your current tree or touching anything
 ```
-git show master:src/john.c
+git show origin/core:src/john.c
 ```
 Note that the `src/` is needed even if your CWD is just that.
 
