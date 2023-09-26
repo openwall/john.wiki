@@ -7,7 +7,7 @@
 - Do not add commented-out options in john.conf, see [#3598](https://github.com/magnumripper/JohnTheRipper/issues/3598)
 
 ```c
-/* Crackpot debug hack for valid() by magnum[tm] */
+/* Crackpot[tm] debug hack for valid() by magnum */
 #define goto if(fprintf(stderr,"%s fail line %d at token '%s', rest '%s'\n",__FUNCTION__,__LINE__,ptr,ctcopy))goto
 ```
 This assumes the "fails" are using eg. `goto error;`, but this can obviously be modified to work with `return 0;` as well:
