@@ -1,0 +1,5 @@
+## Inline vs. static
+For OpenCL functions (as opposed ot kernels), some devices (at least historically) chokes on using `inline`, others on lack of it, yet others require use of `static inline`. At time of this writing we have [a workaround](https://github.com/openwall/john/blob/18eae8da9d095bd4909d3a1f32294c9d0d4bfa08/run/opencl/opencl_misc.h#L54-L72) in opencl_misc.h but it should be rewritten as it would change a `static inline` to `static static inline` which isn't helpful. We should probably define a `DECLSPEC` macro or similar instead. Also, we now have code that use neither or just `static` so either the problem is long gone with current drivers, or it depends on how/where the function is used.
+
+## Struct member initialization
+Using the syntax `AES_KEY akey = { .lt = &lt };` [upset some device](https://github.com/openwall/john/pull/5613/files#r1889881963), better use `AES_KEY akey; akey.lt = &lt;` to be safe.
