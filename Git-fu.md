@@ -13,7 +13,7 @@ $ git config --global merge.ff only
 
 ----
 
-You can show any commit with (most) WS changes muted, using eg. 
+You can show any commit with (most) whitespace changes muted, using eg. 
 ```
 git show -w e137572
 ```
@@ -34,12 +34,12 @@ Note that the `src/` is needed even if your CWD is just that.
 ----
 Check out the tree from a specific date:
 
-This syntax can't be used for anything older than 90 days.
+This syntax only looks at your reflog, so can't be used for anything older than 90 days and doesn't find things that's on your remote but not in your reflag.
 ```
 git checkout bleeding-jumbo@{2017-11-08}
 ```
 
-This works for any date:
+This works for any date (does not use reflog per above):
 ```
 git checkout $(git rev-list -1 --before="2017-11-08 23:59" bleeding-jumbo)
 ```
