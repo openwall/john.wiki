@@ -5,7 +5,7 @@ The following predefined macro names are available.
 
 `__LINE__` The presumed line number (within the current source file) of the current source line (an integer constant).
 
-`__OPENCL_VERSION__` substitutes an integer reflecting the version number of the OpenCL supported by the OpenCL **device**. OpenCL 1.0 will have `__OPENCL_VERSION__` substitute the integer 100. **Note that this macro may not be defined at all on host side.**
+`__OPENCL_VERSION__` substitutes an integer reflecting the version number of the OpenCL supported by the OpenCL **device**. OpenCL 1.0 will substitute the integer 100. **Note that this macro may not be defined at all on host side.**
 
 `__ENDIAN_LITTLE__` is used to determine if the OpenCL device is a little endian architecture or a big endian architecture (an integer constant of 1 if device is little endian and is undefined otherwise). Also refer to CL_DEVICE_ENDIAN_LITTLE specified in the table of OpenCL Device Queries for clGetDeviceInfo.
 
@@ -102,7 +102,7 @@ __GPU__
 `__Hawaii__` is confirmed too. Note to self: `__HAWAII__` is not it. They are Capitalized lower case.
 
 ### CPU devices:
-**Note: Do not use these. They are AMD-specific.** Although nowadays we define `__CPU__` ourselves for non-AMD.
+**Note: Do not use these, they are AMD-specific.** Although nowadays we define `__CPU__` ourselves for non-AMD.
 ```
 __CPU__
 __X86__
@@ -121,12 +121,18 @@ Here's some things our shared code always define:
 
 `OPENCL_COMPILER` is always defined to 1 for run-time OpenCL compilation. It can be used in header files that are also sourced from host side (this will be undefined then).
 
-`__OS_X__` is defined to 1 on OS X.
+`__GPU__` is defined to 1 for GPU devices.
 
 `__CPU__` is defined to 1 for CPU devices.
 
-`__GPU__` is defined to 1 for GPU devices.
+`__OS_X__` is defined to 1 on OS X platform.
 
 `__MESA__` is defined to 1 for MESA platforms.
 
-We also define `DEVICE_INFO` which is a bit field, see opencl_device_info.h for definitions and helper macros. For example, we can do things like `#if amd_vliw5(DEVICE_INFO)` after sourcing that header.
+`__POCL__` is defined to 1 for POCL platforms.
+
+`__BEIGNET__` is defined to 1 for, you guessed it, Beignet platforms.
+
+`__SIZEOF_HOST_SIZE_T__` will be `sizeof(size_t)` passed from host side (needed when a struct passed from host includes size_t member). Beware that this will normally be 8 nowadays while GPU-side likely has it as 4 - structs passed from host that contains size_t members may need som TLC.
+
+We also define `DEVICE_INFO` which is a bit field, see run/opencl/opencl_device_info.h for definitions and helper macros. For example, we can do things like `#if amd_vliw5(DEVICE_INFO)` after sourcing that header.
