@@ -14,5 +14,6 @@ https://hur.st/bloomfilter/?n=128&p=64&m=&k=
 https://www.officedaytime.com/simd512e/simdimg/ternlogcalc.html
 
 ### CUDA best practices
-Most of it applies to OpenCL too. The "memory optimizations" chapter is a good read.
 https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html
+
+Most of it applies to OpenCL too. The "memory optimizations" chapter is a good read.
